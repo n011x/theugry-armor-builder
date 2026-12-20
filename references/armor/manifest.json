@@ -1,0 +1,50 @@
+{
+  "chainmail": {
+    "file": "chainmail.webp",
+    "original_filename": "Redesign_Minecraft_chainmail_armor_d7cb46a3.webp",
+    "sha256": "455c06d22674d3dd44be868961fc5079137e5f2659e25da200be170e4c025bd7",
+    "bytes": 163432,
+    "width": 2048,
+    "height": 1152
+  },
+  "diamond": {
+    "file": "diamond.webp",
+    "original_filename": "Redesign_Minecraft_diamond_armor…_bb5f17d9.webp",
+    "sha256": "63d3283ae7143de0a9ad38d310d102280e95a288d3260aa6323472e2d45e37ec",
+    "bytes": 94508,
+    "width": 2048,
+    "height": 1152
+  },
+  "golden": {
+    "file": "golden.webp",
+    "original_filename": "Redesign_Minecraft_golden_armor_01433cff.webp",
+    "sha256": "113c09f404f6257870cc17725278583e0c695a6b25aa2aee30eea99a1b329f83",
+    "bytes": 88370,
+    "width": 2048,
+    "height": 1152
+  },
+  "iron": {
+    "file": "iron.webp",
+    "original_filename": "Minecraft_medieval_knight_armor_…_bd8198eb.webp",
+    "sha256": "7a1cdcaea2d550121bf419473614522d750030b292e547874e0b4caa5a325d6d",
+    "bytes": 85484,
+    "width": 2048,
+    "height": 1152
+  },
+  "leather": {
+    "file": "leather.webp",
+    "original_filename": "Redesign_Minecraft_leather_rogue…_ef4cef36.webp",
+    "sha256": "07b31c40c10628c37206b54be03906f32eb1ba06ecf652bd8bd658b7ec8eb7e4",
+    "bytes": 62640,
+    "width": 2048,
+    "height": 1152
+  },
+  "netherite": {
+    "file": "netherite.webp",
+    "original_filename": "Redesign_Minecraft_netherite_armor_9164d4e8.webp",
+    "sha256": "5433868160e4857c5886881f916bbc01e7fca83432998bb6d876d5488e43cb16",
+    "bytes": 72982,
+    "width": 2048,
+    "height": 1152
+  }
+}
