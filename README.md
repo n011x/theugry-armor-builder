@@ -1,25 +1,32 @@
-# THEUGRY — Armor Builder
+# Armor Builder · броня для Blockbench
 
-Переосмысление стандартной экипировки Minecraft в единой стилистике THEUGRY. Шесть **утверждённых авторских концептов**, 24 элемента. Это production handoff для Codex/Blockbench MCP, не готовый мод.
+Начните со своего рисунка и готового каркаса игрока. В шаблоне уже есть опоры головы, плеч и ног, четыре съёмных слота и отдельные заготовки основных пластин. Для ручной работы достаточно Blockbench. Агент может прочитать те же инструкции и использовать доступное подключение MCP.
 
-## Начать работу
-1. Клонировать репозиторий и открыть его в Codex, работающем с уже подключённым Blockbench MCP.
-2. Рекомендуемый агент для пилота: Astra 6.3 Persistent.
-3. Передать текст из [START_HERE.md](START_HERE.md) или начать с [AGENTS.md](AGENTS.md). Проектный skill доступен в `.agents/skills/theugry-armor-builder/`; его можно вызвать явно, а если рантайм не обнаруживает проектные skills, открыть SKILL.md непосредственно.
-4. Выполнить [железный пилот](tasks/001-iron-pilot.md) и предоставить результат для ревью.
+**[Classic · рука 4](.agents/skills/theugry-armor-builder/assets/classic.bbmodel)** · **[Slim · рука 3](.agents/skills/theugry-armor-builder/assets/slim.bbmodel)** · [Инструкция для первого комплекта](START_HERE.md) · [Инструкция для агента](AGENTS.md)
 
-[Методология](.agents/skills/theugry-armor-builder/references/methodology.md) · [Skill](.agents/skills/theugry-armor-builder/SKILL.md) · [Спецификация](.agents/skills/theugry-armor-builder/references/armor-spec.md) · [Статус](work/STATUS.md) · [Порядок производства](tasks/ROADMAP.md)
+1. Откройте подходящий `.bbmodel`, сразу сохраните копию под своим именем. Включайте скрытую группу `L0_*` для примерки.
+2. В сером материале подгоните контур спереди и глубину в профиль. Замените заготовки своими деталями. Для открытого лица оставьте проём.
+3. Проверьте крупно углы маски, изнанку плеч и стык наколенника с сапогом. Разверните UV и проверьте сетку до покраски. [Утилита без зависимостей](.agents/skills/theugry-armor-builder/references/tools.md) разворачивает каркас в отдельной копии.
+4. Сохраните мастер, текстуру и виды. Откройте сохранённый проект ещё раз и снимите по одному слоту.
 
-## Утверждённые референсы
-| Материал | Оригинал | Статус |
+## Как пользоваться вне репозитория
+
+**Вручную** можно взять один шаблон. Его серая текстура встроена. **Для агента** переносится папка [theugry-armor-builder](.agents/skills/theugry-armor-builder) целиком, включая assets, references и scripts. При отсутствии поддержки навыков дайте агенту путь к [SKILL.md](.agents/skills/theugry-armor-builder/SKILL.md). Для автоматической развёртки и проверки нужен Python 3.9+. Привязки к поставщику модели, внешнему сервису, конкретному MCP-клиенту и платным зависимостям нет.
+
+Для переноса навыка можно собрать ZIP. Создайте каталог `dist`, убедитесь, что внутри папки навыка нет временных или приватных файлов, и выполните из корня следующую команду.
+
+```sh
+python3 -m zipfile -c dist/theugry-armor-builder.zip .agents/skills/theugry-armor-builder
+```
+
+## Примеры THEUGRY
+
+Владелец утвердил внешний вид шести базовых комплектов, а также игровые эталоны **Crimson Court R2** и **Divine Ichor — Ascension**. [Статус и локальные мастера](work/STATUS.md) · [Выводы по сборке](work/RETROSPECTIVE.md) · [Карта материалов](.agents/skills/theugry-armor-builder/references/armor-spec.md) · [Игровой эталон Divine Ichor](references/ichor/README.md)
+
+| [Железо](references/armor/iron.webp) | [Кожа](references/armor/leather.webp) | [Кольчуга](references/armor/chainmail.webp) |
 |---|---|---|
-| Железо | [iron.webp](references/armor/iron.webp) | Пилот |
-| Кожа | [leather.webp](references/armor/leather.webp) | Очередь |
-| Кольчуга | [chainmail.webp](references/armor/chainmail.webp) | Очередь |
-| Золото | [golden.webp](references/armor/golden.webp) | Очередь |
-| Алмаз | [diamond.webp](references/armor/diamond.webp) | Очередь |
-| Незерит | [netherite.webp](references/armor/netherite.webp) | Очередь |
+| Центральное ребро и перфорация | Швы и асимметричные сумки | Плетение на UV |
+| [Золото](references/armor/golden.webp) | [Алмаз](references/armor/diamond.webp) | [Незерит](references/armor/netherite.webp) |
+| Ступени и орнамент | Скошенные грани | Тёмный металл и заклёпки |
 
-![Железная броня — утверждённый арт](references/armor/iron.webp)
-
-Рабочие ассеты сохраняются в projects/<material>/. Исходники артов неизменны. Конкретная версия 1.21.x, загрузчик, рендерер и экспорт проверяются перед интеграцией. Нет лицензии на публичное распространение. Никакие модели ещё не изготовлены.
+Рабочие файлы могут отсутствовать в отдельной копии репозитория. Шаблоны и инструменты работают без них. Утверждение внешнего вида не подтверждает совместимость с игровым клиентом. Для исходных артов и ассетов THEUGRY разрешение на публичное распространение не предоставлено.

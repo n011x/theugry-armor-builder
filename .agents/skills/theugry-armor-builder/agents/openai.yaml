@@ -1,4 +1,4 @@
 interface:
   display_name: "THEUGRY Armor Builder"
-  short_description: "Сборка 3D-брони через Blockbench MCP"
-  default_prompt: "Используй $theugry-armor-builder для реконструкции брони по утверждённому арту."
+  short_description: "Сборка и проверка 3D-брони в Blockbench по своему арту"
+  default_prompt: "Используй $theugry-armor-builder для работы с моей бронёй в Blockbench. Сверь силуэт и посадку с моим артом и проверь стыки до покраски."
