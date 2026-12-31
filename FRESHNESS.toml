@@ -1,0 +1,28 @@
+# Bi-weekly Knowledge Freshness & Sync schedule for theugry-model-builder.
+# Owned and audited every 14 days by mc-agent (`audit-knowledge`) under orchestrator oversight.
+
+[freshness]
+repo_id = "theugry-model-builder"
+owner_agent = "mc-agent"
+cadence_days = 14
+last_audit = "2026-12-31"
+next_audit_due = "2027-01-14"
+evidence_gate = true
+auto_push = false
+
+[scope]
+domains = [
+  "armor",
+  "weapons-and-tools",
+  "blocks-and-decor",
+  "bosses-and-entities",
+]
+sync_targets = [
+  ".agents/skills/theugry-model-builder/SKILL.md",
+  ".agents/skills/theugry-model-builder/references/methodology.md",
+  ".agents/skills/theugry-model-builder/references/tools.md",
+  ".agents/skills/theugry-model-builder/references/review.md",
+  "work/STATUS.md",
+]
+verify_command = "python3 -B -m unittest discover -s tests"
+package_command = "python3 -m zipfile -c dist/theugry-model-builder.zip .agents/skills/theugry-model-builder"

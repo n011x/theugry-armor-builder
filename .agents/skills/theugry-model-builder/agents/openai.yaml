@@ -1,0 +1,4 @@
+interface:
+  display_name: "THEUGRY Model Builder"
+  short_description: "Сборка, правка и проверка 3D-моделей Minecraft в Blockbench (броня, оружие, блоки, боссы)"
+  default_prompt: "Используй $theugry-model-builder для работы с моей 3D-моделью в Blockbench (броня, оружие/инструмент, 3D-блок или босс). Сверь силуэт, габариты и стыки с артом до покраски и сдай проверенный мастер."

@@ -8,7 +8,7 @@ import unittest
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-SKILL = ROOT / ".agents" / "skills" / "theugry-armor-builder"
+SKILL = ROOT / ".agents" / "skills" / "theugry-model-builder"
 CLASSIC = SKILL / "assets" / "classic.bbmodel"
 sys.path.insert(0, str(SKILL / "scripts"))
 import armor

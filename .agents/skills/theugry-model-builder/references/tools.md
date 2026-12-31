@@ -13,8 +13,8 @@
 После подгонки сохраните копию как `blockout.bbmodel`. Можно сначала попробовать команды прямо на шаблоне. В примере для определённости выбран Classic.
 
 ```sh
-python3 .agents/skills/theugry-armor-builder/scripts/armor.py pack .agents/skills/theugry-armor-builder/assets/classic.bbmodel trial-grid --checker
-python3 .agents/skills/theugry-armor-builder/scripts/armor.py pack .agents/skills/theugry-armor-builder/assets/classic.bbmodel trial-paint
+python3 .agents/skills/theugry-model-builder/scripts/armor.py pack .agents/skills/theugry-model-builder/assets/classic.bbmodel trial-grid --checker
+python3 .agents/skills/theugry-model-builder/scripts/armor.py pack .agents/skills/theugry-model-builder/assets/classic.bbmodel trial-paint
 ```
 
 Исходный файл остаётся на месте. Каждая команда создаёт **новую папку** с `armor.bbmodel` и `atlas.png`. Существующий каталог не перезаписывается. В выходной копии заново назначаются все грани, прежняя краска и параметры граней в неё не переносятся. Для анимированных проектов и чистовой покраски эта операция не подходит.
@@ -27,7 +27,7 @@ python3 .agents/skills/theugry-armor-builder/scripts/armor.py pack .agents/skill
 ## Проверка готовой работы
 
 ```sh
-python3 .agents/skills/theugry-armor-builder/scripts/armor.py check trial-paint/armor.bbmodel --atlas trial-paint/atlas.png
+python3 .agents/skills/theugry-model-builder/scripts/armor.py check trial-paint/armor.bbmodel --atlas trial-paint/atlas.png
 ```
 
 Для нестандартной плотности или полей передайте те же `--density` и `--padding`, что использовали при развёртке. Можно передать несколько путей подряд без `--atlas`. При нарушении профиля код выхода ненулевой. Отчёт показывает число деталей в слотах и граней с учётом манекена.
@@ -39,8 +39,8 @@ python3 .agents/skills/theugry-armor-builder/scripts/armor.py check trial-paint/
 Для правки сохраните копию до начала работы и меняйте вторую. Пример для двух планок маски, чьи верхние передние углы должны сходиться.
 
 ```sh
-python3 .agents/skills/theugry-armor-builder/scripts/armor.py check before.bbmodel --joint face_rim breathe
-python3 .agents/skills/theugry-armor-builder/scripts/armor.py check after.bbmodel --joint face_rim breathe --baseline before.bbmodel --slot head
+python3 .agents/skills/theugry-model-builder/scripts/armor.py check before.bbmodel --joint face_rim breathe
+python3 .agents/skills/theugry-model-builder/scripts/armor.py check after.bbmodel --joint face_rim breathe --baseline before.bbmodel --slot head
 ```
 
 Подставьте имена двух кубоидов вашего рига. В системе одной родительской группы сравниваются точки `(from.x или to.x, to.y, from.z)` после поворота вокруг origin в порядке Blockbench ZYX. Для каждой первой планки выбирается ближайшая вторая. Проверьте сокращённые UUID при повторяющихся именах. Это расстояние между контрольными точками в единицах модели, не ширина видимой щели. Для скоса с нахлёстом ноль может быть ошибочной целью. Боковые и нижние стыки так не измеряются.
